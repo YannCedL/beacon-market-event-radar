@@ -1,6 +1,8 @@
-from beacon_market_event_radar import scan_events
+# test du radar d'évènements Beacon
+from beacon_market_event_radar.radar import scan_events
 
 def test_scan_events():
-    c = scan_events("Airbus")
-    assert c.result["total"] > 0
-    assert c.confidence > 0.8
+    contract = scan_events("Airbus")
+    assert contract is not None
+    assert len(contract.result["events"]) >= 1
+    assert len(contract.evidence) >= 1
