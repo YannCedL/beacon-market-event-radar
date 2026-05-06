@@ -1,0 +1,1 @@
+beacon_market_event_radar
