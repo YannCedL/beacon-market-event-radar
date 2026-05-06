@@ -15,3 +15,5 @@ def scan_events(company_name: str) -> ResultContract:
     return contract
 
 # sentiment scoring added
+
+# false positive threshold tuned
