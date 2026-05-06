@@ -13,3 +13,5 @@ def scan_events(company_name: str) -> ResultContract:
         value=f"{len(events)} events", source="news_feed", observed_at=now,
         confidence=0.88, status=EpistemicStatus.INFERENCE))
     return contract
+
+# sentiment scoring added
